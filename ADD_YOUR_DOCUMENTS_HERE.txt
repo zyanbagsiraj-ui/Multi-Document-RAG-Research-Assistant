@@ -1,0 +1,9 @@
+Generative Artificial Intelligence (GenAI) is one of the fastest-growing technologies in the modern world. It enables computers to generate human-like text, images, audio, videos, and computer code. Large Language Models (LLMs) such as GPT, Gemini, and Llama are widely used in applications like chatbots, virtual assistants, content generation, and document analysis.
+
+Generative AI works using deep learning techniques and neural network architectures. One of the most important architectures is the Transformer, which uses an attention mechanism to understand relationships between words in a sentence. Before processing text, the system converts words into tokens. These tokens are transformed into numerical representations called embeddings.
+
+Prompt engineering is another important concept in Generative AI. It involves writing clear instructions to guide an AI model toward producing accurate and relevant responses. Retrieval-Augmented Generation (RAG) improves the quality of responses by retrieving relevant information from external documents and providing it as context to the language model.
+
+Vector databases such as FAISS and ChromaDB store embeddings and help retrieve information based on semantic similarity. Frameworks such as LangChain and LangGraph help developers build advanced AI applications, including intelligent agents and multi-step workflows.
+
+Generative AI is used in healthcare, education, banking, software development, customer support, and business automation. However, it also has challenges such as hallucinations, data privacy, bias, security risks, and computational costs. Therefore, developers must evaluate AI outputs carefully and build reliable, secure, and responsible AI systems.
